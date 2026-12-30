@@ -3,24 +3,24 @@
 一个每小时运行一次的新闻 URL 采集器，覆盖 15 个新闻源。URL 数组保存在 Git 仓库的 `data/` 目录下，每行一条 URL，方便后续采集时通过 diff 直接看出新增内容。Dataverse 上的全文发布版本属于历史存档。
 
 ## 数据
-更新时间 2026-12-30 19:44:03
-各数组位于 `data/` 目录，每行一条 URL。下表为当前实测数量，合计 **1,085,571** 条。
+更新时间 2026-12-31 03:20:25
+各数组位于 `data/` 目录，每行一条 URL。下表为当前实测数量，合计 **1,085,873** 条。
 
 | 文件 | URL 数 |
 |---|---:|
-| `abc_urls.json` | 249,889 |
-| `aljazeera_urls.json` | 8,123 |
-| `bbc_urls.json` | 1,270 |
-| `cbs_urls.json` | 165,913 |
-| `cnn_urls.json` | 48,456 |
-| `dw_urls.json` | 2,948 |
-| `guardian_urls.json` | 10,855 |
-| `lat_urls.json` | 79,903 |
-| `nbc_urls.json` | 102,459 |
-| `npr_urls.json` | 70,603 |
-| `nyt_urls.json` | 139,133 |
-| `politico_urls.json` | 14,804 |
+| `abc_urls.json` | 249,907 |
+| `aljazeera_urls.json` | 8,148 |
+| `bbc_urls.json` | 1,276 |
+| `cbs_urls.json` | 165,942 |
+| `cnn_urls.json` | 48,475 |
+| `dw_urls.json` | 2,959 |
+| `guardian_urls.json` | 10,903 |
+| `lat_urls.json` | 79,912 |
+| `nbc_urls.json` | 102,476 |
+| `npr_urls.json` | 70,613 |
+| `nyt_urls.json` | 139,151 |
+| `politico_urls.json` | 14,808 |
 | `propub_urls.json` | 2,559 |
-| `usat_urls.json` | 90,722 |
-| `wapo_urls.json` | 97,934 |
-| **合计** | **1,085,571** |
+| `usat_urls.json` | 90,799 |
+| `wapo_urls.json` | 97,945 |
+| **合计** | **1,085,873** |
